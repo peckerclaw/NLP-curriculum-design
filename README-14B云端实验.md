@@ -31,7 +31,7 @@
 
 高分实验报告：
 
-`sentiment-agent-qlora/docs/实验报告-14B云端QLoRA与Prompt-Reflection高分版.md`
+`sentiment-agent-qlora/docs/中文情感分析实验报告-v8.md`
 
 技术复现文档：
 
@@ -66,4 +66,5 @@ LoRA/QLoRA 微调将任务格式和标签边界写入少量 adapter 参数。3B 
 更多命令见：
 
 `sentiment-agent-qlora/docs/技术复现文档-14B云端QLoRA实验.md`
+
 

@@ -9,8 +9,8 @@ from docx.shared import Cm, Pt, RGBColor
 
 
 ROOT = Path(__file__).resolve().parents[1]
-MD_PATH = ROOT / "sentiment-agent-qlora" / "docs" / "实验报告-14B云端QLoRA与Prompt-Reflection高分版.md"
-DOCX_PATH = ROOT / "sentiment-agent-qlora" / "docs" / "实验报告-14B云端QLoRA与Prompt-Reflection高分版.docx"
+MD_PATH = ROOT / "sentiment-agent-qlora" / "docs" / "中文情感分析实验报告-v8.md"
+DOCX_PATH = ROOT / "sentiment-agent-qlora" / "docs" / "中文情感分析实验报告-v8.docx"
 
 
 def set_run_font(run, size=12, bold=False, color=None, mono=False):
@@ -198,4 +198,5 @@ def build_docx():
 
 if __name__ == "__main__":
     build_docx()
+
 

@@ -1,0 +1,53 @@
+﻿{
+  "accuracy": 0.9567822980292728,
+  "macro_f1": 0.9566092290274606,
+  "weighted_f1": 0.9567320827531995,
+  "classification_report": {
+    "negative": {
+      "precision": 0.9430946291560103,
+      "recall": 0.9761747187293184,
+      "f1-score": 0.959349593495935,
+      "support": 4533.0
+    },
+    "positive": {
+      "precision": 0.9728983688833124,
+      "recall": 0.9355694980694981,
+      "f1-score": 0.9538688645589863,
+      "support": 4144.0
+    },
+    "accuracy": 0.9567822980292728,
+    "macro avg": {
+      "precision": 0.9579964990196613,
+      "recall": 0.9558721083994082,
+      "f1-score": 0.9566092290274606,
+      "support": 8677.0
+    },
+    "weighted avg": {
+      "precision": 0.9573284308651195,
+      "recall": 0.9567822980292728,
+      "f1-score": 0.9567320827531995,
+      "support": 8677.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      4425,
+      108
+    ],
+    [
+      267,
+      3877
+    ]
+  ],
+  "n": 8677,
+  "invalid_outputs": 6,
+  "invalid_output_rate": 0.0006914832315316353,
+  "reflection_count": 2426,
+  "reflection_rate": 0.2795897199492912,
+  "reflection_changed_label_count": 93,
+  "reflection_changed_label_rate": 0.03833470733718054,
+  "base_model": "$MODEL_ROOT/Qwen2.5-14B-Instruct",
+  "adapter_path": "$ARTIFACT_ROOT/adapters/qwen25_14b_4bit-sentiment-lora-cloud-14b4bit-full-20260529-1935",
+  "prompt": "p3_few_shot",
+  "threshold": 0.7
+}

@@ -1,0 +1,48 @@
+﻿{
+  "accuracy": 0.958971994929123,
+  "macro_f1": 0.958866705847675,
+  "weighted_f1": 0.9589600030064068,
+  "classification_report": {
+    "negative": {
+      "precision": 0.9557058695177831,
+      "recall": 0.9662475181998676,
+      "f1-score": 0.9609477841158403,
+      "support": 4533.0
+    },
+    "positive": {
+      "precision": 0.962628236443576,
+      "recall": 0.9510135135135135,
+      "f1-score": 0.9567856275795096,
+      "support": 4144.0
+    },
+    "accuracy": 0.958971994929123,
+    "macro avg": {
+      "precision": 0.9591670529806795,
+      "recall": 0.9586305158566906,
+      "f1-score": 0.958866705847675,
+      "support": 8677.0
+    },
+    "weighted avg": {
+      "precision": 0.9590118841012204,
+      "recall": 0.958971994929123,
+      "f1-score": 0.9589600030064068,
+      "support": 8677.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      4380,
+      153
+    ],
+    [
+      203,
+      3941
+    ]
+  ],
+  "n": 8677,
+  "invalid_outputs": 5,
+  "invalid_output_rate": 0.0005762360262763627,
+  "base_model": "$MODEL_ROOT/Qwen2.5-14B-Instruct",
+  "adapter_path": "$ARTIFACT_ROOT/adapters/qwen25_14b_4bit-sentiment-lora-cloud-14b4bit-full-20260529-1935",
+  "prompt": "p2_json"
+}

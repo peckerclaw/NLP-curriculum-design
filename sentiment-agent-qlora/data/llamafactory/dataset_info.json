@@ -1,0 +1,20 @@
+﻿{
+  "sentiment_all_train": {
+    "file_name": "sentiment_all_train.jsonl",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "sentiment_all_validation": {
+    "file_name": "sentiment_all_validation.jsonl",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  }
+}

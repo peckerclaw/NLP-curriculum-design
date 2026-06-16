@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="560" viewBox="0 0 980 560">
+<defs>
+  <linearGradient id="blueGrad" x1="0" x2="0" y1="0" y2="1">
+    <stop offset="0%" stop-color="#3b82f6"/>
+    <stop offset="100%" stop-color="#1d4ed8"/>
+  </linearGradient>
+  <linearGradient id="orangeGrad" x1="0" x2="0" y1="0" y2="1">
+    <stop offset="0%" stop-color="#f59e0b"/>
+    <stop offset="100%" stop-color="#d97706"/>
+  </linearGradient>
+  <linearGradient id="greenGrad" x1="0" x2="0" y1="0" y2="1">
+    <stop offset="0%" stop-color="#22c55e"/>
+    <stop offset="100%" stop-color="#15803d"/>
+  </linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+    <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#64748b" flood-opacity="0.20"/>
+  </filter>
+</defs>
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<style>
+text { font-family: Arial, 'Microsoft YaHei', sans-serif; fill: #0f172a; }
+.title { font-size: 23px; font-weight: 700; }
+.subtitle { font-size: 13px; fill: #475569; }
+.axis { font-size: 12px; fill: #475569; }
+.label { font-size: 12px; fill: #334155; }
+.value { font-size: 12px; font-weight: 700; fill: #0f172a; }
+.grid { stroke: #dbe3ee; stroke-width: 1; }
+.card { fill: #ffffff; stroke: #e2e8f0; stroke-width: 1; filter: url(#shadow); }
+</style>
+<rect x="35" y="25" width="910" height="490" rx="18" class="card"/>
+<text x="490.0" y="60" text-anchor="middle" class="title">Local 3B / 3000-sample validation chain</text>
+<line x1="105" y1="405.0" x2="910" y2="405.0" class="grid"/>
+<text x="95" y="409.0" text-anchor="end" class="axis">90</text>
+<line x1="105" y1="348.6" x2="910" y2="348.6" class="grid"/>
+<text x="95" y="352.6" text-anchor="end" class="axis">91</text>
+<line x1="105" y1="292.3" x2="910" y2="292.3" class="grid"/>
+<text x="95" y="296.3" text-anchor="end" class="axis">92</text>
+<line x1="105" y1="235.9" x2="910" y2="235.9" class="grid"/>
+<text x="95" y="239.9" text-anchor="end" class="axis">93</text>
+<line x1="105" y1="179.5" x2="910" y2="179.5" class="grid"/>
+<text x="95" y="183.5" text-anchor="end" class="axis">94</text>
+<line x1="105" y1="123.2" x2="910" y2="123.2" class="grid"/>
+<text x="95" y="127.2" text-anchor="end" class="axis">95</text>
+<line x1="105" y1="405" x2="910" y2="405" stroke="#334155"/>
+<line x1="105" y1="95" x2="105" y2="405" stroke="#334155"/>
+<rect x="105.0" y="322.1" width="143.4" height="82.9" rx="7" fill="#94a3b8"/>
+<text x="176.7" y="313.1" text-anchor="middle" class="value">91.47</text>
+<text x="176.7" y="455" text-anchor="middle" class="axis">base
+direct</text>
+<rect x="270.4" y="252.8" width="143.4" height="152.2" rx="7" fill="url(#blueGrad)"/>
+<text x="342.1" y="243.8" text-anchor="middle" class="value">92.70</text>
+<text x="342.1" y="455" text-anchor="middle" class="axis">base
+best prompt</text>
+<rect x="299.1" y="415.0" width="86" height="22" rx="11" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="342.1" y="430.0" text-anchor="middle" class="label">Δ +1.23pp</text>
+<rect x="435.8" y="230.3" width="143.4" height="174.7" rx="7" fill="#60a5fa"/>
+<text x="507.5" y="221.3" text-anchor="middle" class="value">93.10</text>
+<text x="507.5" y="455" text-anchor="middle" class="axis">base
+reflection</text>
+<rect x="464.5" y="415.0" width="86" height="22" rx="11" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="507.5" y="430.0" text-anchor="middle" class="label">Δ +0.40pp</text>
+<rect x="601.2" y="144.0" width="143.4" height="261.0" rx="7" fill="url(#orangeGrad)"/>
+<text x="672.9" y="135.0" text-anchor="middle" class="value">94.63</text>
+<text x="672.9" y="455" text-anchor="middle" class="axis">LoRA
+direct</text>
+<rect x="629.9" y="415.0" width="86" height="22" rx="11" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="672.9" y="430.0" text-anchor="middle" class="label">Δ +1.53pp</text>
+<rect x="766.6" y="141.8" width="143.4" height="263.2" rx="7" fill="url(#greenGrad)"/>
+<text x="838.3" y="132.8" text-anchor="middle" class="value">94.67</text>
+<text x="838.3" y="455" text-anchor="middle" class="axis">LoRA
+best prompt</text>
+<rect x="795.3" y="415.0" width="86" height="22" rx="11" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="838.3" y="430.0" text-anchor="middle" class="label">Δ +0.04pp</text>
+<text x="55" y="265" transform="rotate(-90 55 265)" text-anchor="middle" class="axis">Accuracy (%)</text>
+</svg>

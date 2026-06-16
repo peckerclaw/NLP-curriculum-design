@@ -1,0 +1,186 @@
+﻿{
+  "accuracy": 0.9005416618646997,
+  "macro_f1": 0.8991920055047289,
+  "weighted_f1": 0.8997149301302555,
+  "confusion_matrix": [
+    [
+      4409,
+      124
+    ],
+    [
+      739,
+      3405
+    ]
+  ],
+  "classification_report": {
+    "negative": {
+      "precision": 0.8564491064491064,
+      "recall": 0.972645047429958,
+      "f1-score": 0.9108563164962297,
+      "support": 4533
+    },
+    "positive": {
+      "precision": 0.9648625672995182,
+      "recall": 0.8216698841698842,
+      "f1-score": 0.8875276945132282,
+      "support": 4144
+    },
+    "accuracy": 0.9005416618646997,
+    "macro avg": {
+      "precision": 0.9106558368743123,
+      "recall": 0.8971574657999211,
+      "f1-score": 0.8991920055047289,
+      "support": 8677
+    },
+    "weighted avg": {
+      "precision": 0.9082256861153628,
+      "recall": 0.9005416618646997,
+      "f1-score": 0.8997149301302555,
+      "support": 8677
+    }
+  },
+  "n": 8677,
+  "source_predictions": "D:\\自然语言处理\\课设\\cloud_finetune\\full_runs\\cloud-14b4bit-full-20260529-1935-final\\sentiment-agent-qlora-cloud\\results\\cloud_runs\\cloud-14b4bit-full-20260529-1935\\base_full_infer\\predictions.csv",
+  "default_for_unparsed": "negative",
+  "invalid_outputs": 589,
+  "invalid_output_rate": 0.06788060389535554,
+  "parseable_n": 8088,
+  "parseable_metrics": {
+    "accuracy": 0.9468348170128585,
+    "macro_f1": 0.9462438853084179,
+    "weighted_f1": 0.9467079896894999,
+    "confusion_matrix": [
+      [
+        4253,
+        124
+      ],
+      [
+        306,
+        3405
+      ]
+    ],
+    "classification_report": {
+      "negative": {
+        "precision": 0.9328800175477079,
+        "recall": 0.9716700936714645,
+        "f1-score": 0.9518800358102059,
+        "support": 4377
+      },
+      "positive": {
+        "precision": 0.9648625672995182,
+        "recall": 0.9175424413904608,
+        "f1-score": 0.9406077348066298,
+        "support": 3711
+      },
+      "accuracy": 0.9468348170128585,
+      "macro avg": {
+        "precision": 0.9488712924236131,
+        "recall": 0.9446062675309627,
+        "f1-score": 0.9462438853084179,
+        "support": 8088
+      },
+      "weighted avg": {
+        "precision": 0.9475545034686981,
+        "recall": 0.9468348170128585,
+        "f1-score": 0.9467079896894999,
+        "support": 8088
+      }
+    }
+  },
+  "strict_invalid_wrong_metrics": {
+    "accuracy": 0.8825630978448773,
+    "macro_f1": 0.8814306322579519,
+    "weighted_f1": 0.8819501241368599,
+    "confusion_matrix": [
+      [
+        4253,
+        280
+      ],
+      [
+        739,
+        3405
+      ]
+    ],
+    "classification_report": {
+      "negative": {
+        "precision": 0.8519631410256411,
+        "recall": 0.9382307522611957,
+        "f1-score": 0.893018372703412,
+        "support": 4533
+      },
+      "positive": {
+        "precision": 0.9240162822252375,
+        "recall": 0.8216698841698842,
+        "f1-score": 0.869842891812492,
+        "support": 4144
+      },
+      "accuracy": 0.8825630978448773,
+      "macro avg": {
+        "precision": 0.8879897116254393,
+        "recall": 0.8799503182155399,
+        "f1-score": 0.8814306322579519,
+        "support": 8677
+      },
+      "weighted avg": {
+        "precision": 0.8863745985721581,
+        "recall": 0.8825630978448773,
+        "f1-score": 0.8819501241368599,
+        "support": 8677
+      }
+    }
+  },
+  "parse_sources": {
+    "情感倾向": 6671,
+    "json_unmapped": 582,
+    "raw_text": 107,
+    "sentiment": 1310,
+    "unparsed": 7
+  },
+  "parsed_labels": {
+    "positive": 3529,
+    "negative": 4559,
+    "None": 589
+  },
+  "unmapped_values_top20": [
+    [
+      "中性",
+      238
+    ],
+    [
+      "混合",
+      238
+    ],
+    [
+      "中立",
+      80
+    ],
+    [
+      "neutral",
+      14
+    ],
+    [
+      "mixed",
+      7
+    ],
+    [
+      "复杂/感伤",
+      1
+    ],
+    [
+      "矛盾",
+      1
+    ],
+    [
+      "复杂/矛盾",
+      1
+    ],
+    [
+      "幽默",
+      1
+    ],
+    [
+      "复杂",
+      1
+    ]
+  ]
+}

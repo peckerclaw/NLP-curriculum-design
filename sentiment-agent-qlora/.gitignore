@@ -1,0 +1,8 @@
+data/processed/
+data/llamafactory/*.jsonl
+models/
+results/
+__pycache__/
+*.pyc
+.venv/
+.env

@@ -1,0 +1,48 @@
+﻿{
+  "accuracy": 0.9173677538319696,
+  "macro_f1": 0.9167118723724749,
+  "weighted_f1": 0.9170432202786352,
+  "classification_report": {
+    "negative": {
+      "precision": 0.8882783882783882,
+      "recall": 0.9629384513567174,
+      "f1-score": 0.9241028898062877,
+      "support": 4533.0
+    },
+    "positive": {
+      "precision": 0.9553547701302153,
+      "recall": 0.867519305019305,
+      "f1-score": 0.909320854938662,
+      "support": 4144.0
+    },
+    "accuracy": 0.9173677538319696,
+    "macro avg": {
+      "precision": 0.9218165792043018,
+      "recall": 0.9152288781880111,
+      "f1-score": 0.9167118723724749,
+      "support": 8677.0
+    },
+    "weighted avg": {
+      "precision": 0.920313023105399,
+      "recall": 0.9173677538319696,
+      "f1-score": 0.9170432202786352,
+      "support": 8677.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      4365,
+      168
+    ],
+    [
+      549,
+      3595
+    ]
+  ],
+  "n": 8677,
+  "invalid_outputs": 70,
+  "invalid_output_rate": 0.00806730436786908,
+  "base_model": "$MODEL_ROOT/Qwen2.5-14B-Instruct",
+  "adapter_path": null,
+  "prompt": "p1_label_rules"
+}

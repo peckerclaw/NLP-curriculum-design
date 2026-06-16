@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Model and training artifacts
+models/
+artifacts/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+
+# Large/generated outputs
+full_runs/
+logs/
+runs/
+*.tar.gz
+*.zip
+*_predictions.csv
+predictions.csv
+
+# Credentials and local environment
+ssh-to-*.txt
+*SKILL.md
+*.pem
+*.key
+*.env
